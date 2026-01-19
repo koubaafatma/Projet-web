@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>koubaa fatma | Quiz</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#content">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <span class="title">koubaa fatma</span>
+          <span class="subtitle">Quiz JavaScript</span>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="parcours.html">Parcours</a>
+        <a href="competences.html">Compétences</a>
+        <a href="stages.html">Stages</a>
+        <a href="evenements.html">Événements</a>
+        <a href="matieres.html">Matières</a>
+        <a href="passions.html">Passions</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="contact.html">Contact</a>
+        <a href="temoignage.html">Témoignage IIT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" class="main container">
+    <div class="card">
+      <h1>Quiz : Bases du Web ✅</h1>
+      <p>Répondez aux 10 questions puis cliquez sur <strong>Valider</strong> pour obtenir la note et la correction.</p>
+
+      <form id="quiz-form" class="form">
+        <fieldset class="item">
+          <legend><strong>Q1.</strong> HTML sert principalement à :</legend>
+          <label><input type="radio" name="q1" value="a" /> Styliser la page</label><br />
+          <label><input type="radio" name="q1" value="b" /> Structurer le contenu</label><br />
+          <label><input type="radio" name="q1" value="c" /> Gérer une base de données</label>
+        </fieldset>
+
+        <fieldset class="item">
+          <legend><strong>Q2.</strong> CSS contrôle :</legend>
+          <label><input type="radio" name="q2" value="a" /> La mise en forme</label><br />
+          <label><input type="radio" name="q2" value="b" /> La logique serveur</label><br />
+          <label><input type="radio" name="q2" value="c" /> Le système de fichiers</label>
+        </fieldset>
+
+        <fieldset class="item">
+          <legend><strong>Q3.</strong> JavaScript sert à :</legend>
+          <label><input type="radio" name="q3" value="a" /> Écrire des requêtes SQL</label><br />
+          <label><input type="radio" name="q3" value="b" /> Créer des images</label><br />
+          <label><input type="radio" name="q3" value="c" /> Ajouter de l’interactivité</label>
+        </fieldset>
+
+        <fieldset class="item">
+          <legend><strong>Q4.</strong> Laquelle est une balise sémantique ?</legend>
+          <label><input type="radio" name="q4" value="a" /> &lt;div&gt;</label><br />
+          <label><input type="radio" name="q4" value="b" /> &lt;header&gt;</label><br />
+          <label><input type="radio" name="q4" value="c" /> &lt;span&gt;</label>
+        </fieldset>
+
+        <fieldset class="item">
+          <legend><strong>Q5.</strong> Sélectionner une classe en CSS :</legend>
+          <label><input type="radio" name="q5" value="a" /> .maClasse</label><br />
+          <label><input type="radio" name="q5" value="b" /> #maClasse</label><br />
+          <label><input type="radio" name="q5" value="c" /> maClasse()</label>
+        </fieldset>
+
+        <fieldset class="item">
+          <legend><strong>Q6.</strong> En JavaScript, <code>let</code> est :</legend>
+          <label><input type="radio" name="q6" value="a" /> Toujours global</label><br />
+          <label><input type="radio" name="q6" value="b" /> Uniquement pour CSS</label><br />
+          <label><input type="radio" name="q6" value="c" /> À portée de bloc</label>
+        </fieldset>
+
+        <fieldset class="item">
+          <legend><strong>Q7.</strong> Quelle balise crée un lien ?</legend>
+          <label><input type="radio" name="q7" value="a" /> &lt;p&gt;</label><br />
+          <label><input type="radio" name="q7" value="b" /> &lt;a&gt;</label><br />
+          <label><input type="radio" name="q7" value="c" /> &lt;h1&gt;</label>
+        </fieldset>
+
+        <fieldset class="item">
+          <legend><strong>Q8.</strong> Quelle balise est utilisée pour la navigation ?</legend>
+          <label><input type="radio" name="q8" value="a" /> &lt;nav&gt;</label><br />
+          <label><input type="radio" name="q8" value="b" /> &lt;main&gt;</label><br />
+          <label><input type="radio" name="q8" value="c" /> &lt;footer&gt;</label>
+        </fieldset>
+
+        <fieldset class="item">
+          <legend><strong>Q9.</strong> SQL sert à :</legend>
+          <label><input type="radio" name="q9" value="a" /> Styliser les pages</label><br />
+          <label><input type="radio" name="q9" value="b" /> Compiler Java</label><br />
+          <label><input type="radio" name="q9" value="c" /> Interroger une base de données</label>
+        </fieldset>
+
+        <fieldset class="item">
+          <legend><strong>Q10.</strong> L’agilité (Agile) mise sur :</legend>
+          <label><input type="radio" name="q10" value="a" /> Une seule livraison finale</label><br />
+          <label><input type="radio" name="q10" value="b" /> Des itérations + feedback</label><br />
+          <label><input type="radio" name="q10" value="c" /> Zéro planification</label>
+        </fieldset>
+
+        <div class="social">
+          <button id="btn-grade" class="btn primary">Valider</button>
+          <button id="btn-reset" class="btn danger">Réinitialiser</button>
+        </div>
+      </form>
+
+      <section id="quiz-result" aria-live="polite" style="margin-top:14px;"></section>
+      <section id="quiz-corrections" style="margin-top:10px;"></section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> koubaa fatma</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>

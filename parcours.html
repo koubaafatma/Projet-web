@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Koubaa Fatma | Parcours</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#content">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <span class="title">Koubaa Fatma</span>
+          <span class="subtitle">Parcours académique</span>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="parcours.html">Parcours</a>
+        <a href="competences.html">Compétences</a>
+        <a href="stages.html">Stages</a>
+        <a href="evenements.html">Certifications</a>
+        <a href="matieres.html">Matières & Projets</a>
+        <a href="passions.html">Passions</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="contact.html">Contact</a>
+        <a href="temoignage.html">Témoignage IIT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" class="main container">
+    <div class="card">
+      <h1>Parcours académique 🎓</h1>
+      <p>Résumé de mon parcours et de mes diplômes.</p>
+
+      <div class="section-title">
+        <h2>Éducation</h2>
+        <span>IIT — Sfax</span>
+      </div>
+
+      <section class="list" aria-label="Liste des diplômes">
+        <article class="item">
+          <h3>Licence en Informatique — 3ème année</h3>
+          <div class="meta">IIT (International Institute of Technology), Sfax • 2024–2025</div>
+          <p>Approfondissement du développement logiciel et web, projets académiques, travail en équipe.</p>
+        </article>
+
+        <article class="item">
+          <h3>Licence en Informatique — 2ème année</h3>
+          <div class="meta">IIT, Sfax • 2023–2024</div>
+          <p>Programmation, bases de données, projets encadrés.</p>
+        </article>
+
+        <article class="item">
+          <h3>Licence en Informatique — 1ère année</h3>
+          <div class="meta">IIT, Sfax • 2022–2023</div>
+          <p>Fondamentaux : algorithmique, web, outils de développement.</p>
+        </article>
+
+        <article class="item">
+          <h3>Baccalauréat — Économie & Gestion</h3>
+          <div class="meta">Lycée 25 juillet 1957, Sfax • 2022</div>
+          <p>Base solide en organisation, rigueur et analyse.</p>
+        </article>
+      </section>
+
+      <div class="section-title" style="margin-top:18px;">
+        <h2>Diplômes (avec photos)</h2>
+        <span>assets/bac.jpg • assets/licence.jpg</span>
+      </div>
+
+      <div class="grid" style="grid-template-columns: repeat(2, 1fr);">
+        <figure>
+          <img src="assets/bac.jpg" alt="Certificat baccalauréat" />
+          <figcaption>Baccalauréat (photo)</figcaption>
+        </figure>
+
+        <figure>
+          <img src="assets/licence.jpg" alt="Diplôme de licence" />
+          <figcaption>Diplôme de licence (photo)</figcaption>
+        </figure>
+      </div>
+
+      <div class="notice" style="margin-top:12px;">
+        Si l’image est tournée, ajoutez la classe <code>rotate-90</code> au tag <code>&lt;img&gt;</code>.
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Koubaa Fatma</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

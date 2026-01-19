@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Koubaa Fatma | Accueil</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#content">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <span class="title">Koubaa Fatma</span>
+          <span class="subtitle">Étudiante en Licence Informatique — IIT</span>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="parcours.html">Parcours</a>
+        <a href="competences.html">Compétences</a>
+        <a href="stages.html">Stages</a>
+        <a href="evenements.html">Certifications</a>
+        <a href="matieres.html">Matières & Projets</a>
+        <a href="passions.html">Passions</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="contact.html">Contact</a>
+        <a href="temoignage.html">Témoignage IIT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" class="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <article class="card">
+          <h1>Bienvenue 👋</h1>
+          <p>
+            Je suis <strong>Koubaa Fatma</strong>, étudiante en informatique.
+            Passionnée par le développement web et la création de solutions innovantes,
+            je cherche à mettre en œuvre mes compétences techniques au service de projets stimulants
+            tout en apprenant constamment.
+          </p>
+
+          <div class="badges" aria-label="Mots-clés">
+            <span class="badge">Développement Web</span>
+            <span class="badge">JavaScript</span>
+            <span class="badge">C# / PHP</span>
+            <span class="badge">MySQL</span>
+            <span class="badge">Scrum</span>
+          </div>
+
+          <div class="social" style="margin-top:14px;">
+            <a class="btn primary" href="quiz.html">Faire le Quiz</a>
+            <a class="btn" href="matieres.html">Voir mes projets</a>
+            <a class="btn" href="https://github.com/koubaafatma" target="_blank" rel="noopener">GitHub</a>
+          </div>
+
+          <div class="notice" style="margin-top:12px;">
+            Images : placez vos fichiers dans <code>/assets</code> et utilisez les noms
+            <code>profile.jpg</code>, <code>scrum.jpg</code>, <code>bac.jpg</code>, <code>licence.jpg</code>.
+          </div>
+        </article>
+
+        <aside class="card">
+          <div class="profile">
+            <div class="avatar" aria-label="Photo de profil">
+              <img src="assets/profile.jpg" alt="Photo de profil de Koubaa Fatma" />
+            </div>
+            <div>
+              <h2 style="margin:0;">Koubaa Fatma</h2>
+              <p style="margin:0;color:var(--muted);">Étudiante en Licence Informatique</p>
+              <p style="margin:0;color:var(--muted);">IIT (International Institute of Technology), Sfax</p>
+            </div>
+          </div>
+
+          <ul class="contact-list" aria-label="Coordonnées">
+            <li><span class="icon">✉</span> <a href="mailto:fatma.koubaa@iit.ens.tn">fatma.koubaa@iit.ens.tn</a></li>
+            <li><span class="icon">☎</span> <a href="tel:+216291567567">+216 291 567 567</a></li>
+            <li><span class="icon">📍</span> Sfax, route de Tunis</li>
+            <li><span class="icon">⌂</span> <a href="https://github.com/koubaafatma" target="_blank" rel="noopener">github.com/koubaafatma</a></li>
+          </ul>
+
+          <div class="section-title" style="margin-top:14px;">
+            <h2>Accès rapide</h2>
+            <span>Pages clés</span>
+          </div>
+
+          <div class="list">
+            <a class="item" href="competences.html">
+              <h3 style="margin:0 0 4px;">Compétences techniques</h3>
+              <p style="margin:0;color:var(--muted);">Langages, frameworks, SGBD, méthodes…</p>
+            </a>
+
+            <a class="item" href="stages.html">
+              <h3 style="margin:0 0 4px;">Expériences</h3>
+              <p style="margin:0;color:var(--muted);">Stage SubSoft + AIESEC Tunisie</p>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="section-title">
+        <h2>Résumé</h2>
+        <span>Ce que vous trouverez</span>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Parcours</h3>
+          <p>Mes années d’études et diplômes.</p>
+        </div>
+        <div class="card">
+          <h3>Projets</h3>
+          <p>Projets académiques + PFE Marketplace Website.</p>
+        </div>
+        <div class="card">
+          <h3>Quiz & Contact</h3>
+          <p>Quiz en JavaScript + formulaire de contact.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Koubaa Fatma — Site personnel</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
